@@ -42,7 +42,6 @@ Similar apps: eBay, fb's buy/sell feature, messenger
 * search + browse listings
 * search for other users
 * view book listing details
-* home (feed)
 * flag/report user
 
 #### External services
@@ -69,25 +68,25 @@ Similar apps: eBay, fb's buy/sell feature, messenger
 [The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!]
 
 #### Week 1
-_planing your app_
-* [goals for the week]
+_planning your app_
+* Lay out specific sequence of views and how the app will be used. Implement fb/google login.
 
 #### Week 2
 _finishing a usable build_
-* [goals for the week, should be finishing a usable app]
+* Implement textbook search and add feature. Let users post listings and details.
 
 #### Week 3
-* [goals for the week]
+* Implement paypal/venmo system. Also add private messaging, or "preferred method of contact" if short on time.
 
 #### Week 4
-* [goals for the week, should be finishing all core features]
+* Add flag/report users option. 
 
 #### Week 5
 _starting the polish_
-* [goals for the week]
+* Add all new art and needed icons. Add user search.
 
 #### Week 6
 _submitting to the App Store_
-* [goals for the week, should be finishing the polish -- demo day on Saturday!]
+* Make user interface more smooth, add book favorites.
 
 [Back to top ^](#)
