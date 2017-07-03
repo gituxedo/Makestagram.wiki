@@ -20,13 +20,14 @@
 ### App Design
 
 #### Objective
-[explain the goal of the app]
+A platform where students can directly buy/rent/sell books to other local students for low prices. 
 
 #### Audience
-[who is this app targeting?]
+College and high school students: many students do not have a lot of free time nor a lot of cash. They will use this app when they need to buy new textbooks but can't afford the high costs.
 
 #### Experience
-[how will your users interact with this app?]
+As a normal user, I can post book listings or book requests when I need to sell or buy a book. Sellers/Renters can set their price and buyers can respond. There will be a private messaging feature for further negotiation. Sellers will be encouraged to keep their prices low and attractive to buyers, and buyers will get secondhand books for a much cheaper price than the university sells them at. Money will be paid through the app, and students will pay before they receive the book. If the buyer refuses to give the seller the book, he/she can be reported.
+Similar apps: eBay, fb's buy/sell feature, messenger
 
 [Back to top ^](#)
 
@@ -35,18 +36,27 @@
 ### Technical
 
 #### Screens
-* [list the different screens used in the app]
+* login (connect with fb/google)
+* DM
+* pay for book(s)
+* search + browse listings
+* search for other users
+* view book listing details
+* home (feed)
+* flag/report user
 
 #### External services
-* [list which APIs or external services will your app use?]
+* Hangouts/some messaging API
+* Paypal/venmo
+* some search engine/algorithm
 
 #### Views, View Controllers, and other Classes
 * Views
-  * [list all views you will need]
+  * Home, login, pay, user search, book search, private messaging, flagging/reporting
 * View Controllers
-  * [list all view controllers you will need]
+  * Home, login, pay, user search, book search, private messaging, flagging/reporting
 * Other Classes
-  * [list any other classes you will need]
+  * private messaging, user profiles, 
 
 #### Data models
 * [list all Parse data models your app will need]
