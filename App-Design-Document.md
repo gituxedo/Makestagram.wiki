@@ -26,7 +26,7 @@ A platform where students can directly buy/rent/sell books to other local studen
 College and high school students: many students do not have a lot of free time nor a lot of cash. They will use this app when they need to buy new textbooks but can't afford the high costs.
 
 #### Experience
-As a normal user, I can post book listings or book requests when I need to sell or buy a book. Sellers/Renters can set their price and buyers can respond. There will be a private messaging feature for further negotiation. Sellers will be encouraged to keep their prices low and attractive to buyers, and buyers will get secondhand books for a much cheaper price than the university sells them at. Money will be paid through the app, and students will pay before they receive the book. If the buyer refuses to give the seller the book, he/she can be reported.
+As a normal user, I can post book listings or book requests when I need to sell or buy a book. Sellers/Renters can set their price and buyers can respond. There will be a private messaging feature for further negotiation. Sellers will be encouraged to keep their prices low and attractive to buyers, and buyers will get secondhand books for a much cheaper price than the university sells them at. Money will not be paid through the app, so students can settle the payments whenever convenient.
 Similar apps: eBay, fb's buy/sell feature, messenger
 
 [Back to top ^](#)
@@ -38,24 +38,21 @@ Similar apps: eBay, fb's buy/sell feature, messenger
 #### Screens
 * login (connect with fb/google)
 * DM
-* pay for book(s)
 * search + browse listings
-* search for other users
-* view book listing details
+* view book listing details (popup)
 * flag/report user
 
 #### External services
-* Hangouts/some messaging API
-* Paypal/venmo
-* some search engine/algorithm
+* Some messaging API
+* some search engine algorithm
 
 #### Views, View Controllers, and other Classes
 * Views
-  * Home, login, pay, user search, book search, private messaging, flagging/reporting
+  * Home, login, book search, private messaging, flagging/reporting
 * View Controllers
-  * Home, login, pay, user search, book search, private messaging, flagging/reporting
+  * Home, login, book search, private messaging, flagging/reporting
 * Other Classes
-  * private messaging, user profiles, 
+  * private messaging, user profiles, listings
 
 #### Data models
 * [list all Parse data models your app will need]
@@ -69,14 +66,14 @@ Similar apps: eBay, fb's buy/sell feature, messenger
 
 #### Week 1
 _planning your app_
-* Lay out specific sequence of views and how the app will be used. Implement fb/google login.
+* Implement fb/google login. Set up all view controllers. Begin post listings feature.
 
 #### Week 2
 _finishing a usable build_
 * Implement textbook search and add feature. Let users post listings and details.
 
 #### Week 3
-* Implement paypal/venmo system. Also add private messaging, or "preferred method of contact" if short on time.
+* Add private messaging or "preferred method of contact" if short on time.
 
 #### Week 4
 * Add flag/report users option. 
