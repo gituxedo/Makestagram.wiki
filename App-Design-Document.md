@@ -26,8 +26,8 @@ A platform where students can directly buy/rent/sell books to other local studen
 College and high school students: many students do not have a lot of free time nor a lot of cash. They will use this app when they need to buy new textbooks but can't afford the high costs.
 
 #### Experience
-As a normal user, I can post book listings or book requests when I need to sell or buy a book. Sellers/Renters can set their price and buyers can respond. There will be a private messaging feature for further negotiation. Sellers will be encouraged to keep their prices low and attractive to buyers, and buyers will get secondhand books for a much cheaper price than the university sells them at. Money will not be paid through the app, so students can settle the payments whenever convenient.
-Similar apps: eBay, fb's buy/sell feature, messenger
+Users will create an account, which you can log into using FB, google, or a normal account. As a normal user, I can post book listings when I want to sell/rent a book. Sellers/Renters can set their price and buyers can respond. There will be a private messaging feature for further negotiation. Sellers will be encouraged to keep their prices low and attractive to buyers, and buyers will get secondhand books for a much cheaper price than the university sells them at. Money will not be paid through the app, so students can settle the payments whenever convenient.
+Similar apps: eBay, fb's buy/sell groups, messenger
 
 [Back to top ^](#)
 
@@ -37,25 +37,61 @@ Similar apps: eBay, fb's buy/sell feature, messenger
 
 #### Screens
 * login (connect with fb/google)
-* DM
+* post location
+* pick: browse listings, or post a listing
 * search + browse listings
+* post listing
 * view book listing details (popup)
+* private messaging screen
 * flag/report user
 
 #### External services
 * Some messaging API
-* some search engine algorithm
+* some search API
+* location API
+* Firebase API
+* Facebook API
 
 #### Views, View Controllers, and other Classes
 * Views
-  * Home, login, book search, private messaging, flagging/reporting
+  * loginView (connect with fb/google)
+  * locationView: select where you're from
+  * transitionView: choose to browse listings, or post a listing
+  * listingsView: search + browse listings
+  * postListingView: post your own listing
+  * messageView: private messaging screen
+  * flagView: flag/report user
 * View Controllers
-  * Home, login, book search, private messaging, flagging/reporting
+  * loginView (connect with fb/google)
+  * locationView: select where you're from
+  * transitionView: choose to browse listings, or post a listing
+  * listingsView: search + browse listings
+  * postListingView: post your own listing
+  * messageView: private messaging screen
 * Other Classes
-  * private messaging, user profiles, listings
+  * User, Listing
 
 #### Data models
-* [list all Parse data models your app will need]
+* User
+  * username
+  * password
+  * email/fb
+  * location
+    * state
+    * city
+    * school
+* Listing
+  * title
+  * edition
+  * author
+  * Condition
+    * Perfect
+    * Like new
+    * Good
+    * Fair
+    * Poor
+  * price
+  * extra notes
 
 [Back to top ^](#)
 
@@ -80,7 +116,7 @@ _finishing a usable build_
 
 #### Week 5
 _starting the polish_
-* Add all new art and needed icons. Add user search.
+* Add all new art and needed icons.
 
 #### Week 6
 _submitting to the App Store_
