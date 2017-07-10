@@ -59,6 +59,7 @@ Similar apps: eBay, fb's buy/sell groups, messenger
   * transitionView: choose to browse listings, or post a listing
   * listingsView: search + browse listings
   * postListingView: post your own listing
+  * listingDetailView: view listing details
   * messageView: private messaging screen
   * flagView: flag/report user
 * View Controllers
@@ -67,6 +68,7 @@ Similar apps: eBay, fb's buy/sell groups, messenger
   * transitionView: choose to browse listings, or post a listing
   * listingsView: search + browse listings
   * postListingView: post your own listing
+  * listingDetailView: view details
   * messageView: private messaging screen
 * Other Classes
   * User, Listing
@@ -102,24 +104,29 @@ Similar apps: eBay, fb's buy/sell groups, messenger
 
 #### Week 1
 _planning your app_
-* Implement fb/google login. Set up all view controllers. Begin post listings feature.
+* lay out UI (paper prototype -> storyboards)
+* Implement fb/google login through firebase. 
+* Implement post listings feature.
 
 #### Week 2
 _finishing a usable build_
-* Implement textbook search and add feature. Let users post listings and details.
+* Implement textbook search.
+* Let users post listings and view details.
+* Add a flag/report option which deletes listing after 4 flags.
+* Add a text-messaging API to contact seller
 
 #### Week 3
-* Add private messaging or "preferred method of contact" if short on time.
+* Implement private messaging or "preferred method of contact".
+* Add "rent book" feature, time permitting.
 
 #### Week 4
-* Add flag/report users option. 
+_starting the polish_
+* add book favorites.
+* add all art and icons
 
 #### Week 5
-_starting the polish_
-* Add all new art and needed icons.
-
-#### Week 6
 _submitting to the App Store_
-* Make user interface more smooth, add book favorites.
+* Make user interface smoother
+* polish all new art and needed icons.
 
 [Back to top ^](#)
