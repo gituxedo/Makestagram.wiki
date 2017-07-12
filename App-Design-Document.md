@@ -26,8 +26,8 @@ A platform where students can directly buy/rent/sell books to other local studen
 College and high school students: many students do not have a lot of free time nor a lot of cash. They will use this app when they need to buy new textbooks but can't afford the high costs.
 
 #### Experience
-Users will create an account, which you can log into using FB, google, or a normal account. As a normal user, I can post book listings when I want to sell/rent a book. Sellers/Renters can set their price and buyers can respond. There will be a private messaging feature for further negotiation. Sellers will be encouraged to keep their prices low and attractive to buyers, and buyers will get secondhand books for a much cheaper price than the university sells them at. Money will not be paid through the app, so students can settle the payments whenever convenient.
-Similar apps: eBay, fb's buy/sell groups, messenger
+Users will create an account, which you can log into using FB, google, or an email. As a normal user, I can post book listings when I want to sell/rent a book. Sellers/Renters can set their price and buyers can respond. There will be a private messaging feature for further negotiation. Sellers will be encouraged to keep their prices low and attractive to buyers, and buyers will get secondhand books for a much cheaper price than the university sells them at. Money will not be paid through the app, so students can settle the payments whenever convenient.
+Similar apps: eBay, fb's buy/sell groups
 
 [Back to top ^](#)
 
@@ -75,12 +75,9 @@ Similar apps: eBay, fb's buy/sell groups, messenger
 
 #### Data models
 * User
-  * username
-  * password
+  * name
   * email/fb
-  * location
-    * state
-    * city
+  * location (coords)
     * school
 * Listing
   * title
