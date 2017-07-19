@@ -1,1 +1,1 @@
-moved to `https://github.com/gituxedo/UBookIt/wiki/App-Design-Document`
+moved to [https://github.com/gituxedo/UBookIt/wiki/App-Design-Document](https://github.com/gituxedo/UBookIt/wiki/App-Design-Document)
