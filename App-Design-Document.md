@@ -1,0 +1,1 @@
+moved to `https://github.com/gituxedo/UBookIt/wiki/App-Design-Document`
